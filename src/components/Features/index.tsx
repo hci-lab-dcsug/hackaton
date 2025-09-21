@@ -5,7 +5,7 @@ import Link from "next/link";
 
 const Features = () => {
   return (
-    <section className="pb-8 pt-20 dark:bg-dark lg:pb-[70px] lg:pt-[120px]">
+    <section className="pb-8 pt-20 bg-white dark:bg-dark-50 lg:pb-[70px] lg:pt-[120px] transition-colors duration-300">
       <div className="container">
         {/* <SectionTitle
           subtitle="Aim"

@@ -16,10 +16,10 @@ const SingleFaq = (props: { question: string; answer: string }) => {
               </svg>
             </div>
             <div className="w-full">
-              <h3 className="mb-6 text-xl font-semibold text-dark dark:text-white sm:text-2xl lg:text-xl xl:text-2xl">
+              <h3 className="mb-6 text-xl font-semibold text-dark dark:text-white sm:text-2xl lg:text-xl xl:text-2xl transition-colors duration-300">
                 {question}
               </h3>
-              <p className="text-base text-body-color dark:text-dark-6">
+              <p className="text-base text-body-color dark:text-gray-300 transition-colors duration-300">
                 {answer}
               </p>
             </div>

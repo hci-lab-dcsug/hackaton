@@ -107,17 +107,17 @@ const Mentors = () => {
   ];
 
   return (
-    <section className="py-8 px-6 bg-gray-100">
+    <section className="py-8 px-6 bg-gray-100 dark:bg-dark-50 transition-colors duration-300">
       <div className="container mx-auto">
-        <h1 className="text-3xl font-bold text-center mb-4 dark:text-black">Mentors</h1>
-        <p className="text-center mb-6 text-gray-700">
+        <h1 className="text-3xl font-bold text-center mb-4 text-gray-900 dark:text-white transition-colors duration-300">Mentors</h1>
+        <p className="text-center mb-6 text-gray-700 dark:text-gray-300 transition-colors duration-300">
           Meet our mentors across various categories. Each category will have at least 3 mentors.
         </p>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {categories.map((category, index) => (
-            <div key={index} className="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow">
-              <h2 className="text-xl text-black font-bold mb-2">{category.title}</h2>
-              <p className="text-gray-600 mb-4">{category.description}</p>
+            <div key={index} className="bg-white dark:bg-dark-100 p-6 rounded-lg shadow-md hover:shadow-lg transition-all duration-300">
+              <h2 className="text-xl text-black dark:text-white font-bold mb-2 transition-colors duration-300">{category.title}</h2>
+              <p className="text-gray-600 dark:text-gray-300 mb-4 transition-colors duration-300">{category.description}</p>
               <div className="space-y-8">
                 {category.mentors.map((mentor, mIndex) => (
                   <div key={mIndex} className="flex flex-col items-center">
@@ -129,14 +129,14 @@ const Mentors = () => {
                       />
                     </div>
                     <div className="text-center">
-                      <h3 className="font-semibold text-gray-900 text-lg">{mentor.name}</h3>
-                      <p className="text-sm text-blue-600 mb-2">{mentor.role}</p>
-                      <p className="text-sm text-gray-600 text-justify">{mentor.bio}</p>
+                      <h3 className="font-semibold text-gray-900 dark:text-white text-lg transition-colors duration-300">{mentor.name}</h3>
+                      <p className="text-sm text-blue-600 dark:text-blue-400 mb-2 transition-colors duration-300">{mentor.role}</p>
+                      <p className="text-sm text-gray-600 dark:text-gray-300 text-justify transition-colors duration-300">{mentor.bio}</p>
                     </div>
                   </div>
                 ))}
                 {category.mentors.length === 0 && (
-                  <div className="text-gray-400 italic text-center py-4">
+                  <div className="text-gray-400 dark:text-gray-500 italic text-center py-4 transition-colors duration-300">
                     Mentors to be announced soon
                   </div>
                 )}

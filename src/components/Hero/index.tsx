@@ -5,7 +5,7 @@ import { FaMapMarkerAlt, FaCalendarAlt, FaUsers, FaDollarSign, FaUserFriends, Fa
 const Hero = () => {
   return (
     <>
-      <section id="home" className="relative overflow-hidden pt-[120px] md:pt-[130px] lg:pt-[160px] bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500">
+      <section id="home" className="relative overflow-hidden pt-[120px] md:pt-[130px] lg:pt-[160px] bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 dark:from-dark-100 dark:via-dark-200 dark:to-dark-300 transition-colors duration-300">
         <div className="absolute inset-0 flex items-center justify-center overflow-hidden">
           <FaUsers className="absolute text-white opacity-20 animate-bounce w-16 h-16" style={{ top: '10%', left: '10%' }} />
           <FaDollarSign className="absolute text-white opacity-20 animate-bounce w-12 h-12" style={{ top: '20%', left: '30%', animationDelay: '0.2s' }} />

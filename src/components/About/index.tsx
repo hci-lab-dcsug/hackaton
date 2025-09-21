@@ -40,7 +40,7 @@ const Timeline = () => {
   ];
 
   return (
-    <div className="timeline-container mt-10 bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 p-8 rounded-lg shadow-lg">
+    <div className="timeline-container mt-10 bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 dark:from-dark-100 dark:via-dark-200 dark:to-dark-300 p-8 rounded-lg shadow-lg transition-colors duration-300">
       <h2 className="text-3xl font-bold text-center text-white mb-8">Timelines</h2>
       <div className="timeline flex flex-col items-center space-y-8">
         {timelineData.map((item, index) => (
@@ -95,16 +95,16 @@ const About = () => {
   return (
     <section
       id="about"
-      className="relative bg-gray-1 pb-8 pt-20 dark:bg-dark-2 lg:pb-[70px] lg:pt-[120px]"
+      className="relative bg-gray-1 pb-8 pt-20 dark:bg-dark-50 lg:pb-[70px] lg:pt-[120px] transition-colors duration-300"
     >
       <div className="container relative z-10">
         <div className="-mx-4 flex flex-wrap items-center">
           <div className="w-full px-4 lg:w-1/2">
             <div className="mb-12 max-w-[540px] lg:mb-0">
-              <h2 className="mb-6 text-2xl font-semibold leading-snug text-dark dark:text-white sm:text-3xl sm:leading-tight">
+              <h2 className="mb-6 text-2xl font-semibold leading-snug text-dark dark:text-white sm:text-3xl sm:leading-tight transition-colors duration-300">
                 The Tɛkyerɛma pa hackathon is a collaboration between <Link href="https://www.ucl.ac.uk/" className="text-blue-500 hover:underline">University College London</Link> and <Link href="https://ug.edu.gh" className="text-blue-500 hover:underline">University of Ghana</Link> to be delivered at the UG, Accra, Ghana in May 2025.          
                 </h2>
-              <p className="mb-6 text-base leading-relaxed text-gray-700 dark:text-gray-300">
+              <p className="mb-6 text-base leading-relaxed text-gray-700 dark:text-gray-200 transition-colors duration-300">
                 A curated dataset of a selected Ghanaian language, Akan, is available to participants to support their project.
               </p>
               {!isAuthorized && (

@@ -1,26 +1,22 @@
 import ScrollUp from "@/components/Common/ScrollUp";
-import Hero from "@/components/Hero";
-import Features from "@/components/Features";
-import CallToAction from "@/components/CallToAction";
-import Mentors from "@/components/Mentors"; // Ensure the correct import path
-import Faq from "@/components/Faq";
-import Materials from "@/components/Materials";
+import HomeHero from "@/components/HomeHero";
+import AboutSection from "@/components/AboutSection";
+import ImpactStats from "@/components/ImpactStats";
+import EventHighlights from "@/components/EventHighlights";
 
 export const metadata = {
-  title: "Tɛkyerɛma Pa Hackathon 2025",
-  description: "Join us for an exciting hackathon experience!",
+  title: "Tɛkyerɛma Pa Hackathon - Empowering Communication Through Technology",
+  description: "Join us in creating innovative solutions for individuals with disabilities. Participate in our annual hackathon that makes a real difference in Ghana and beyond.",
 };
 
 export default function Home() {
   return (
-    <main>
+    <main className="bg-white dark:bg-dark-50 transition-colors duration-300">
       <ScrollUp />
-      <Hero />
-      <Features />
-      {/* <CallToAction /> */}
-      <Mentors />
-      <Faq />
-      <Materials />
+      <HomeHero />
+      <AboutSection />
+      <ImpactStats />
+      <EventHighlights />
     </main>
   );
 }

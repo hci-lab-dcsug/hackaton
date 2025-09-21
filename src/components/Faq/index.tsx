@@ -3,7 +3,7 @@ import SingleFaq from "./SingleFaq";
 
 const Faq = () => {
   return (
-    <section className="relative z-20 overflow-hidden bg-white pb-8 pt-20 dark:bg-dark lg:pb-[50px] lg:pt-[120px]">
+    <section className="relative z-20 overflow-hidden bg-white dark:bg-dark-50 pb-8 pt-20 lg:pb-[50px] lg:pt-[120px] transition-colors duration-300">
       <div className="container">
         <SectionTitle
           subtitle="FAQ"

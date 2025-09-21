@@ -29,9 +29,15 @@ export default function RootLayout({
         <head /> will contain the components returned by the nearest parent
         head.js. Find out more at https://beta.nextjs.org/docs/api-reference/file-conventions/head
       */}
-      <head />
+      <head>
+        {/* Google Material Symbols */}
+        <link
+          href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+          rel="stylesheet"
+        />
+      </head>
 
-      <body>
+      <body className="bg-white dark:bg-dark-50 transition-colors duration-300">
         {loading ? (
           <PreLoader />
         ) : (
@@ -43,7 +49,9 @@ export default function RootLayout({
             >
               <ToasterContext />
               <Header />
-              {children}
+              <main className="min-h-screen bg-white dark:bg-dark-50 transition-colors duration-300">
+                {children}
+              </main>
               <Analytics/>
               <Footer />
               <ScrollToTop />

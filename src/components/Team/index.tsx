@@ -5,7 +5,7 @@ import SingleTeam from "./SingleTeam";
 const teamData: TeamType[] = [
   {
     id: 1,
-    name: "Name 1",
+    name: "Kasa Noma",
     designation: "Pos. 1",
     image: "/images/team/team-01.png",
     facebookLink: "/#",
@@ -45,7 +45,7 @@ const Team = () => {
   return (
     <section
       id="team"
-      className="overflow-hidden bg-gray-1 pb-12 pt-20 dark:bg-dark-2 lg:pb-[90px] lg:pt-[120px]"
+      className="overflow-hidden bg-gray-1 pb-12 pt-20 dark:bg-dark-50 lg:pb-[90px] lg:pt-[120px] transition-colors duration-300"
     >
       <div className="container">
         <div className="mb-[60px]">

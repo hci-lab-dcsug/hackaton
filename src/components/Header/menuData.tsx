@@ -25,6 +25,24 @@ const menuData: Menu[] = [
     path: "/contact",
     newTab: false,
   },
+  {
+    id: 5,
+    title: "Contestants",
+    path: "/contestants",
+    newTab: false,
+  },
+  {
+    id: 6,
+    title: "Funders",
+    path: "/funders",
+    newTab: false,
+  },
+  {
+    id: 7,
+    title: "2025 Event",
+    path: "/2025",
+    newTab: false,
+  },
   // {
   //   id: 5,
   //   title: "Hackathon Materials",
