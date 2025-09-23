@@ -1,5 +1,4 @@
 import type { Config } from "tailwindcss";
-const colors = require('tailwindcss/colors')
 
 const config: Config = {
   darkMode: "class",
@@ -11,7 +10,6 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        ...colors,
         primary: "#3B82F6",
         dark: {
           50: "#192841",
@@ -32,5 +30,8 @@ const config: Config = {
     },
   },
   plugins: [require("tailgrids/plugin")],
+  future: {
+    hoverOnlyWhenSupported: true,
+  },
 };
 export default config;

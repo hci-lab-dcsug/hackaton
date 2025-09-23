@@ -18,7 +18,7 @@ const ImpactStats = () => {
             Our Impact in Numbers
           </h2>
           <p className="text-lg text-body-color dark:text-body-color-dark max-w-2xl mx-auto">
-            Since our inception, we've been making a measurable difference in the lives of individuals with speech impairments across Africa.
+            Since our inception, we&apos;ve been making a measurable difference in the lives of individuals with speech impairments across Africa.
           </p>
         </div>
         
@@ -47,7 +47,7 @@ const ImpactStats = () => {
               Join Our Growing Community
             </h3>
             <p className="text-body-color dark:text-body-color-dark mb-6 max-w-2xl mx-auto">
-              Be part of a movement that's creating real change. Whether you're a participant, sponsor, or supporter, 
+              Be part of a movement that&apos;s creating real change. Whether you&apos;re a participant, sponsor, or supporter, 
               your contribution helps us reach more people and develop better solutions.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">

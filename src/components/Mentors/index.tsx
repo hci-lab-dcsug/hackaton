@@ -1,5 +1,7 @@
 "use client";
 
+import Image from "next/image";
+
 const Mentors = () => {
   const categories = [
     {
@@ -122,9 +124,11 @@ const Mentors = () => {
                 {category.mentors.map((mentor, mIndex) => (
                   <div key={mIndex} className="flex flex-col items-center">
                     <div className="w-32 h-32 rounded-lg overflow-hidden mb-4 border-2 border-gray-200">
-                      <img 
+                      <Image 
                         src={mentor.image}
                         alt={mentor.name}
+                        width={128}
+                        height={128}
                         className="w-full h-full object-cover"
                       />
                     </div>

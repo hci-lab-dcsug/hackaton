@@ -70,7 +70,7 @@ const AboutSection = () => {
             </h3>
             <p className="text-lg text-body-color dark:text-body-color-dark leading-relaxed mb-8">
               In Ghana and across Africa, millions of individuals face communication barriers due to speech impairments. 
-              Traditional assistive technologies often don't support local languages, creating additional challenges. 
+              Traditional assistive technologies often don&apos;t support local languages, creating additional challenges. 
               Our hackathon brings together brilliant minds to develop solutions that are culturally relevant, 
               linguistically appropriate, and technologically advanced.
             </p>

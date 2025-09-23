@@ -80,8 +80,8 @@ const EventHighlights = () => {
               Ready to Make a Difference?
             </h3>
             <p className="text-lg text-body-color dark:text-body-color-dark mb-8 max-w-3xl mx-auto">
-              Join us for an incredible journey of innovation, learning, and impact. Whether you're a seasoned developer, 
-              a student with fresh ideas, or someone passionate about accessibility, there's a place for you at the Tɛkyerɛma Pa Hackathon.
+              Join us for an incredible journey of innovation, learning, and impact. Whether you&apos;re a seasoned developer, 
+              a student with fresh ideas, or someone passionate about accessibility, there&apos;s a place for you at the Tɛkyerɛma Pa Hackathon.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link

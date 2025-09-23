@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 
 const Materials = () => {
   const materials = [
@@ -38,9 +39,11 @@ const Materials = () => {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {materials.map((material, index) => (
             <div key={index} className="bg-white dark:bg-dark-100 p-4 rounded-lg shadow-md text-center transition-colors duration-300">
-              <img
+              <Image
                 src={material.thumbnail}
                 alt={`${material.title} Thumbnail`}
+                width={400}
+                height={160}
                 className="w-full h-40 object-cover rounded-md mb-4"
               />
               <h2 className="text-lg font-semibold mb-2 text-gray-900 dark:text-white transition-colors duration-300">{material.title}</h2>

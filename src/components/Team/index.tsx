@@ -5,7 +5,7 @@ import SingleTeam from "./SingleTeam";
 const teamData: TeamType[] = [
   {
     id: 1,
-    name: "Kasa Noma",
+    name: "Name 1",
     designation: "Pos. 1",
     image: "/images/team/team-01.png",
     facebookLink: "/#",
